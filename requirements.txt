@@ -1,0 +1,12 @@
+torch
+pandas
+numpy
+scikit-learn
+gym
+stable-baselines3
+transformers
+fredapi
+requests
+newspaper3k
+lxml
+tqdm
